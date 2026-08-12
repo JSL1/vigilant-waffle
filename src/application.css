@@ -1,0 +1,7 @@
+.body {
+    -fx-background-color: #D99B7F;
+}
+.title {
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+}
