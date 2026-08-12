@@ -7,9 +7,9 @@ import java.util.ArrayList;
 import java.sql.Date;
 
 public class MyConnection {
-    private static final String URL = "jdbc:oracle:thin:@199.212.26.208:1521:SQLD";
-    private static final String USER = "COMP214_M26_ers_4";
-    private static final String PASSWORD = "password";
+    private static final String URL = "";
+    private static final String USER = "";
+    private static final String PASSWORD = "";
 
     public static void main(String[] args) {
         Connection con = null;
